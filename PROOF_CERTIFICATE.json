@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "cert-638079a9ff39",
+  "issued_at_utc": "2026-12-07T08:35:55Z",
+  "topic_id": "PKLR",
+  "project": "frontier-raredisease-genomics",
+  "workspace": "2026-12-07-raredisease-pklr",
+  "pdf_filename": "PKLR_Translational_Pharmacology_Preprint.pdf",
+  "pdf_sha256": "aed11900474dd63837b58129a00a99b79381b88d036db3b0599b3f06ad9d6c22",
+  "pdf_bytes": 1548964,
+  "preproof_lint_passed": true,
+  "rigor_score": 100,
+  "rigor_grade": "A+",
+  "proof_board": {
+    "proof1_forensics": "cursor/grok-4.7:xhigh",
+    "proof2_visual_pdf": "antigravity/gemini-4-neon:xhigh",
+    "proof3_reviewer2_pi": "cursor/grok-4.7:xhigh",
+    "final_signoff": "codex/gpt-6.2-astra:xhigh",
+    "independent_families": [
+      "antigravity",
+      "codex",
+      "cursor"
+    ]
+  },
+  "certified": true,
+  "lint_excerpt": "{\n  \"passed\": true,\n  \"workspace\": \"2026-12-07-raredisease-pklr\",\n  \"critical_count\": 0,\n  \"warning_count\": 0,\n  \"checks_passed\": [\n    \"py_compile (6 scripts)\",\n    \"no_hardcoded_local_paths\",\n    \"no_leaked_se"
+}
