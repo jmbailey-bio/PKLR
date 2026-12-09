@@ -3,7 +3,7 @@
 Passed internal AI review (2026-12-07).
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24921525.svg)](https://doi.org/10.5281/zenodo.24921525)
-[![Verified Reproducible](https://github.com/jmbailey-bio/PKLR/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PKLR/actions/workflows/verify.yml)
+[![Source and artifact checks](https://github.com/jmbailey-bio/PKLR/actions/workflows/verify.yml/badge.svg)](https://github.com/jmbailey-bio/PKLR/actions/workflows/verify.yml)
 
 This preprint examines genotype eligibility, RNA expression in two human sickle cell disease cohorts, hemoglobinopathy safety reports and ligand burial in human pyruvate kinase tetramers. The six proposed compounds are computational structures.
 
